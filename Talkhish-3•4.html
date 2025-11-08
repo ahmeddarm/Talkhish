@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit 4 - Interactive Review (Final)</title>
+<style>
+  @font-face{
+    font-family:"Tajawal";
+    src: local("Tajawal"), local("Tajawal Regular");
+  }
+  body{
+    font-family:"Tajawal", system-ui, -apple-system, Segoe UI, Arial, sans-serif;
+    background:#f4faff; color:#111; margin:0; padding:20px; line-height:1.8;
+  }
+  h1,h2,h3{color:#1565c0}
+  .section{
+    background:#fff; border-radius:12px; padding:20px; margin-bottom:25px;
+    box-shadow:0 3px 8px rgba(0,0,0,.1)
+  }
+  .question{margin:20px 0}
+  .options label{display:block; margin:8px 0}
+  .submit-btn,.start-btn{
+    background:#1565c0; color:#fff; border:0; border-radius:6px;
+    padding:10px 15px; cursor:pointer; margin-top:15px
+  }
+  .start-btn{margin:8px}
+  .result{font-weight:bold; margin-top:20px}
+
+  .hint{
+    display:none;
+    background:#e3f2fd;
+    border:1px solid #bbdefb;
+    color:#0d47a1;
+    border-radius:8px;
+    padding:10px;
+    margin-top:8px;
+  }
+  .hint .en{
+    direction:ltr;
+    text-align:left;
+    unicode-bidi:plaintext;
+  }
+  .hint hr{
+    border:none;
+    border-top:1px solid #bbdefb;
+    margin:6px 0;
+  }
+  .hint .ar{
+    direction:rtl;
+    text-align:right;
+    color:#0b3c7d;
+    font-weight:600;
+    unicode-bidi:plaintext;
+  }
+  .hint-btn{
+    background:#90caf9;
+    border:0;
+    border-radius:50%;
+    width:26px;
+    height:26px;
+    color:#0d47a1;
+    font-weight:700;
+    cursor:pointer;
+  }
+</style>
+</head>
+<body>
+
+<h1>📘 Unit 4 – What Will They Think of Next?</h1>
+
+<!-- 1) GRAMMAR EXPLANATION -->
+<div class="section">
+  <h2>🧩 أولاً: Grammar – الأزمنة وأدوات الربط</h2>
+
+  <h3>1️⃣ Future Perfect (المستقبل التام)</h3>
+  <p>
+    نستخدمه عندما نتكلم عن فعل <b>سيكون قد انتهى</b> قبل وقت أو حدث آخر في المستقبل.<br>
+    <b>الصيغة:</b> will have + past participle (تصريف ثالث)<br>
+    <b>مثال:</b> By 2030, scientists <b>will have found</b> new solutions.<br>
+    ➜ يعني: بحلول 2030، سيكونون قد وجدوا حلولًا.
+  </p>
+
+  <h3>2️⃣ Future Perfect Progressive (المستقبل التام المستمر)</h3>
+  <p>
+    نستخدمه للتركيز على <b>مدة</b> الفعل حتى نقطة معينة في المستقبل.<br>
+    <b>الصيغة:</b> will have been + verb-ing<br>
+    <b>مثال:</b> By next year, I <b>will have been studying</b> English for 5 years.<br>
+    ➜ يهمنا المدة (5 سنوات).
+  </p>
+
+  <h3>3️⃣ Future with Time Clauses (جمل الزمن)</h3>
+  <p>
+    مع: <b>when, before, after, while, until, as soon as</b><br>
+    في جملة الزمن نستخدم <b>المضارع البسيط</b>، وليس will،<br>
+    والجملة الرئيسية فيها <b>will / be going to</b>:
+  </p>
+  <ul>
+    <li>When he <b>finishes</b>, he <b>will rest</b>.</li>
+    <li>Before you <b>go</b>, I <b>will call</b> you.</li>
+  </ul>
+  <p>❗ لا نقول: <s>When he will finish</s></p>
+
+  <h3>4️⃣ Conjunctions – أدوات الربط</h3>
+
+  <h4>🔹 (A) Coordinating Conjunctions</h4>
+  <p>تربط بين جملتين مستقلتين (كل وحدة فيها فاعل + فعل):</p>
+  <ul>
+    <li><b>and</b> = و (إضافة)</li>
+    <li><b>but</b> = لكن (تباين)</li>
+    <li><b>or</b> = أو (اختيار)</li>
+    <li><b>so</b> = لذلك (نتيجة)</li>
+    <li><b>yet</b> = مع ذلك (تباين مفاجئ)</li>
+  </ul>
+  <p>
+    I was tired, <b>so</b> I slept early.<br>
+    I wanted to go, <b>but</b> they didn’t let me.
+  </p>
+
+  <h4>🔹 (B) Correlative Conjunctions (الأزواج)</h4>
+  <ul>
+    <li><b>either … or</b> → للاختيار بين شيئين</li>
+    <li><b>neither … nor</b> → نفي الاثنين</li>
+    <li><b>both … and</b> → كلاهما</li>
+    <li><b>not only … but also</b> → ليس فقط بل أيضًا</li>
+  </ul>
+  <p>
+    Both Ali and Omar are here.<br>
+    He is not only smart but also kind.
+  </p>
+  <p>
+    ✅ الفعل يتفق مع الاسم الأقرب:<br>
+    Either the students or the teacher <b>is</b> happy.<br>
+    Either the teacher or the students <b>are</b> happy.
+  </p>
+</div>
+
+<!-- 2) FORM, MEANING & FUNCTION EXPLANATION -->
+<div class="section">
+  <h2>🧠 ثانياً: Form, Meaning & Function</h2>
+
+  <h3>1️⃣ Simple Present & Simple Past</h3>
+  <ul>
+    <li>نستخدم المضارع البسيط للعادات / الحقائق:
+      <br>They <b>use</b> the Internet every day.</li>
+    <li>نستخدم الماضي البسيط لأحداث انتهت:
+      <br>I <b>was</b> born in Oman.</li>
+    <li>أسئلة المضارع:
+      <br>Do they use the Internet? ➜ Yes, they do.</li>
+    <li>أسئلة الماضي مع "did" + الفعل الأساسي:
+      <br>Did he travel? ➜ Yes, he did.</li>
+  </ul>
+
+  <h3>2️⃣ Comparative Adjectives (للمقارنة بين شيئين)</h3>
+  <ul>
+    <li>صفات قصيرة: adj + er + than
+      <br>tall → taller than</li>
+    <li>صفات طويلة: more + adj + than
+      <br>expensive → more expensive than</li>
+    <li>صفات تنتهي بـ y: نحولها i + er
+      <br>happy → happier than</li>
+    <li>استثناءات:
+      <br>good → better than
+      <br>bad → worse than
+      <br>far → farther/further than</li>
+  </ul>
+  <p>✅ دائمًا نستخدم <b>than</b> بعد المقارنة.</p>
+
+  <h3>3️⃣ Superlative Adjectives (بين أكثر من شيئين)</h3>
+  <ul>
+    <li>صفات قصيرة: the + adj + est
+      <br>tall → the tallest</li>
+    <li>صفات طويلة: the most + adj
+      <br>the most expensive</li>
+    <li>y → iest
+      <br>funny → the funniest</li>
+    <li>استثناءات:
+      <br>good → the best
+      <br>bad → the worst
+      <br>far → the farthest/furthest</li>
+  </ul>
+
+  <h3>4️⃣ تراكيب خاصة</h3>
+  <ul>
+    <li><b>as + adj + as</b> → للمساواة
+      <br>Ali is as tall as Omar.</li>
+    <li><b>not as + adj + as</b> → أقل من
+      <br>This phone is not as cheap as that one.</li>
+    <li><b>The more + …, the more + …</b>
+      <br>The more you study, the better you get.</li>
+  </ul>
+</div>
+
+<!-- 3) REAL TALK EXPLANATION -->
+<div class="section">
+  <h2>💬 ثالثاً: Real Talk – التعابير اليومية</h2>
+
+  <h3>Real Talk 1</h3>
+  <ul>
+    <li><b>lugging</b> = carrying something heavy (يحمل شيء ثقيل)</li>
+    <li><b>ditch</b> = get rid of (يتخلص من)</li>
+    <li><b>check out</b> = look at / try / see (يتفحص / يجرب)</li>
+    <li><b>go with the flow</b> = accept what happens (يمشي مع الوضع)</li>
+    <li><b>hoopla</b> = a lot of noise / excitement (ضجة)</li>
+  </ul>
+
+  <h3>Real Talk 2</h3>
+  <ul>
+    <li><b>just</b> (في السياق) = really / very (جداً)</li>
+    <li><b>hard to swallow</b> = difficult to believe (صعب التصديق)</li>
+    <li><b>a dime a dozen</b> = very common, not special (موجود بكثرة)</li>
+    <li><b>doze off</b> = fall asleep slowly (يغفو)</li>
+  </ul>
+</div>
+
+<!-- 4) QUICK CHECK EXPLANATION -->
+<div class="section">
+  <h2>🧩 رابعاً: Quick Check Vocabulary</h2>
+
+  <h3>Part 1</h3>
+  <ul>
+    <li><b>circuits</b> = paths for electrical currents (دوائر كهربائية)</li>
+    <li><b>condensed</b> = shortened (مختصر)</li>
+    <li><b>determined</b> = decided / strongly motivated (مصمم / حاسم)</li>
+    <li><b>extensively</b> = in a detailed / wide way (على نطاق واسع)</li>
+    <li><b>rank</b> = position / level (رتبة / مستوى)</li>
+    <li><b>span</b> = extend across (يمتد عبر)</li>
+  </ul>
+
+  <h3>Part 2</h3>
+  <ul>
+    <li><b>abrupt</b> = sudden (مفاجئ)</li>
+    <li><b>delusions</b> = false beliefs (أوهام)</li>
+    <li><b>animated</b> = full of life / movement (مفعم بالحيوية / متحرك)</li>
+    <li><b>capture</b> = record / catch / take (يلتقط / يسجل)</li>
+    <li><b>prominent</b> = important / well-known (بارز / مشهور)</li>
+    <li><b>prestigious</b> = highly respected (مرموق)</li>
+    <li><b>death</b> = end of life (موت)</li>
+    <li><b>conspiracy</b> = secret plan by a group (مؤامرة)</li>
+  </ul>
+</div>
+
+<!-- MAIN TEST -->
+<div class="section" id="main-test">
+  <h2>📝 الاختبار الأساسي</h2>
+
+  <div class="question">
+    <p>1️⃣ Choose the correct Future Perfect sentence
+      <button class="hint-btn" onclick="toggleHint('hint1')">?</button>
+    </p>
+    <div class="hint" id="hint1">
+      <div class="en">Hint: Use "will have + past participle" for an action finished before a future time.</div>
+      <hr>
+      <div class="ar">تلميح: استخدم <b>will have + التصريف الثالث</b> لفعل يكتمل قبل وقت مستقبلي آخر.</div>
+    </div>
+    <div class="options">
+      <label><input type="radio" name="q1"> By 2030, I study English.</label>
+      <label><input type="radio" name="q1" data-correct="true"> By 2030, I will have finished school.</label>
+    </div>
+  </div>
+
+  <div class="question">
+    <p>2️⃣ What does <b>a dime a dozen</b> mean?
+      <button class="hint-btn" onclick="toggleHint('hint2')">?</button>
+    </p>
+    <div class="hint" id="hint2">
+      <div class="en">Hint: Describes something very common.</div>
+      <hr>
+      <div class="ar">تلميح: تقال عن شيء منتشر بكثرة وغير مميز.</div>
+    </div>
+    <div class="options">
+      <label><input type="radio" name="q2"> Something very rare</label>
+      <label><input type="radio" name="q2" data-correct="true"> Something very common</label>
+    </div>
+  </div>
+
+  <div class="question">
+    <p>3️⃣ The police uncovered a(n) ______ to kill the president.
+      <button class="hint-btn" onclick="toggleHint('hint3')">?</button>
+    </p>
+    <div class="hint" id="hint3">
+      <div class="en">Hint: A secret illegal plan.</div>
+      <hr>
+      <div class="ar">تلميح: خطة سرّية لارتكاب جريمة أو أذى.</div>
+    </div>
+    <div class="options">
+      <label><input type="radio" name="q3" data-correct="true"> conspiracy</label>
+      <label><input type="radio" name="q3"> death</label>
+    </div>
+  </div>
+
+  <div class="question">
+    <p>4️⃣ This movie is ______ than that one.
+      <button class="hint-btn" onclick="toggleHint('hint4')">?</button>
+    </p>
+    <div class="hint" id="hint4">
+      <div class="en">Hint: "good" uses "better" in comparative.</div>
+      <hr>
+      <div class="ar">تلميح: الصيغة الصحيحة لمقارنة good هي <b>better</b>.</div>
+    </div>
+    <div class="options">
+      <label><input type="radio" name="q4"> good</label>
+      <label><input type="radio" name="q4" data-correct="true"> better</label>
+      <label><input type="radio" name="q4"> the best</label>
+    </div>
+  </div>
+
+  <button class="submit-btn" onclick="checkMain()">تحقق من الإجابات</button>
+  <div class="result" id="main-result"></div>
+</div>
+
+<!-- EXTRA TEST BUTTONS -->
+<div id="extra-buttons" class="section" style="display:none; text-align:center">
+  <h2>🌟 اختبارات إضافية</h2>
+  <button class="start-btn" onclick="startQuiz('quick')">Start Quick Check Test</button>
+  <button class="start-btn" onclick="startQuiz('real')">Start Real Talk Test</button>
+  <button class="start-btn" onclick="startQuiz('words')">Start All Words Test</button>
+  <button class="start-btn" onclick="startQuiz('grammar')">Start Grammar Test</button>
+</div>
+
+<div id="quiz-area"></div>
+
+<script>
+function toggleHint(id){
+  const el = document.getElementById(id);
+  if(!el) return;
+  el.style.display = (el.style.display === 'block') ? 'none' : 'block';
+}
+
+function checkMain(){
+  const qs = document.querySelectorAll('#main-test .question');
+  let score = 0;
+  qs.forEach(q => {
+    const c = q.querySelector('input[data-correct="true"]');
+    if (c && c.checked) score++;
+  });
+  document.getElementById('main-result').innerText =
+    `✅ You got ${score} / ${qs.length} in the main test.`;
+  document.getElementById('extra-buttons').style.display = 'block';
+}
+
+function startQuiz(type){
+  const q = document.getElementById('quiz-area');
+  let html = '';
+
+  if(type === 'quick'){
+    html = `
+    <div class="section" id="quiz-quick">
+      <h2>📘 Quick Check Test</h2>
+
+      <div class="question">
+        <p>1️⃣ "circuits" means:
+          <button class="hint-btn" onclick="toggleHint('qc-h1')">?</button>
+        </p>
+        <div class="hint" id="qc-h1">
+          <div class="en">Hint: Electricity moves along them.</div>
+          <hr><div class="ar">تلميح: مسارات تسير فيها الكهرباء.</div>
+        </div>
+        <div class="options">
+          <label><input type="radio" name="qc1" data-correct="true"> paths for electrical currents</label>
+          <label><input type="radio" name="qc1"> shortened texts</label>
+          <label><input type="radio" name="qc1"> false beliefs</label>
+        </div>
+      </div>
+
+      <div class="question">
+        <p>2️⃣ "condensed" means:
+          <button class="hint-btn" onclick="toggleHint('qc-h2')">?</button>
+        </p>
+        <div class="hint" id="qc-h2">
+          <div class="en">Hint: Made shorter.</div>
+          <hr><div class="ar">تلميح: شيء مختصر أو مُركّز.</div>
+        </div>
+        <div class="options">
+          <label><input type="radio" name="qc2" data-correct="true"> shortened</label>
+          <label><input type="radio" name="qc2"> covering a wide range</label>
+          <label><input type="radio" name="qc2"> excited</label>
+        </div>
+      </div>
+
+      <div class="question">
+        <p>3️⃣ He searched ______ for information.
+          <button class="hint-btn" onclick="toggleHint('qc-h3')">?</button>
+        </p>
+        <div class="hint" id="qc-h3">
+          <div class="en">Hint: In many places, a lot.</div>
+          <hr><div class="ar">تلميح: على نطاق واسع وفي أماكن كثيرة.</div>
+        </div>
+        <div class="options">
+          <label><input type="radio" name="qc3" data-correct="true"> extensively</label>
+          <label><input type="radio" name="qc3"> rank</label>
+          <label><input type="radio" name="qc3"> abrupt</label>
+        </div>
+      </div>
+
+      <div class="question">
+        <p>4️⃣ "prestigious" means:
+          <button class="hint-btn" onclick="toggleHint('qc-h4')">?</button>
+        </p>
+        <div class="hint" id="qc-h4">
+          <div class="en">Hint: Very respected.</div>
+          <hr><div class="ar">تلميح: ذو سمعة عالية ومحترم جدًا.</div>
+        </div>
+        <div class="options">
+          <label><input type="radio" name="qc4" data-correct="true"> highly respected</label>
+          <label><input type="radio" name="qc4"> secret plan</label>
+          <label><input type="radio" name="qc4"> very common</label>
+        </div>
+      </div>
+
+      <div class="question">
+        <p>5️⃣ "conspiracy" means:
+          <button class="hint-btn" onclick="toggleHint('qc-h5')">?</button>
+        </p>
+        <div class="hint" id="qc-h5">
+          <div class="en">Hint: Secret illegal plan.</div>
+          <hr><div class="ar">تلميح: مؤامرة أو خطة سرية لعمل شيء خاطئ.</div>
+        </div>
+        <div class="options">
+          <label><input type="radio" name="qc5" data-correct="true"> secret plan</label>
+          <label><input type="radio" name="qc5"> animated</label>
+          <label><input type="radio" name="qc5"> abrupt</label>
+        </div>
+      </div>
+
+      <button class="submit-btn" onclick="grade('quiz-quick','result-quick')">تحقق من الإجابات</button>
+      <div class="result" id="result-quick"></div>
+    </div>`;
+  }
+
+  if(type === 'real'){
+    html = `
+    <div class="section" id="quiz-real">
+      <h2>💬 Real Talk Test</h2>
+
+      <div class="question">
+        <p>1️⃣ "lugging" means:
+          <button class="hint-btn" onclick="toggleHint('rt-h1')">?</button>
+        </p>
+        <div class="hint" id="rt-h1">
+          <div class="en">Hint: Carrying something heavy.</div>
+          <hr><div class="ar">تلميح: حمل شيء ثقيل ومتعب.</div>
+        </div>
+        <div class="options">
+          <label><input type="radio" name="rt1" data-correct="true"> carrying something heavy</label>
+          <label><input type="radio" name="rt1"> sleeping</label>
+          <label><input type="radio" name="rt1"> shouting</label>
+        </div>
+      </div>
+
+      <div class="question">
+        <p>2️⃣ "ditch" means:
+          <button class="hint-btn" onclick="toggleHint('rt-h2')">?</button>
+        </p>
+        <div class="hint" id="rt-h2">
+          <div class="en">Hint: To throw away / stop using.</div>
+          <hr><div class="ar">تلميح: يتخلص من شيء أو يتركه.</div>
+        </div>
+        <div class="options">
+          <label><input type="radio" name="rt2" data-correct="true"> to get rid of</label>
+          <label><input type="radio" name="rt2"> to love</label>
+          <label><input type="radio" name="rt2"> to fix</label>
+        </div>
+      </div>
+
+      <div class="question">
+        <p>3️⃣ "hard to swallow" means:
+          <button class="hint-btn" onclick="toggleHint('rt-h3')">?</button>
+        </p>
+        <div class="hint" id="rt-h3">
+          <div class="en">Hint: Difficult to believe.</div>
+          <hr><div class="ar">تلميح: صعب التصديق.</div>
+        </div>
+        <div class="options">
+          <label><input type="radio" name="rt3" data-correct="true"> not easy to believe</label>
+          <label><input type="radio" name="rt3"> very funny</label>
+          <label><input type="radio" name="rt3"> easy to understand</label>
+        </div>
+      </div>
+
+      <div class="question">
+        <p>4️⃣ "a dime a dozen" means:
+          <button class="hint-btn" onclick="toggleHint('rt-h4')">?</button>
+        </p>
+        <div class="hint" id="rt-h4">
+          <div class="en">Hint: Very common and not special.</div>
+          <hr><div class="ar">تلميح: شيء متوفر بكثرة وغير مميز.</div>
+        </div>
+        <div class="options">
+          <label><input type="radio" name="rt4" data-correct="true"> very common</label>
+          <label><input type="radio" name="rt4"> very expensive</label>
+          <label><input type="radio" name="rt4"> secret</label>
+        </div>
+      </div>
+
+      <div class="question">
+        <p>5️⃣ He started to ______ during the boring lesson.
+          <button class="hint-btn" onclick="toggleHint('rt-h5')">?</button>
+        </p>
+        <div class="hint" id="rt-h5">
+          <div class="en">Hint: Verb about slowly falling asleep.</div>
+          <hr><div class="ar">تلميح: فعل يعني يغفو أو ينام فجأة.</div>
+        </div>
+        <div class="options">
+          <label><input type="radio" name="rt5"> go with the flow</label>
+          <label><input type="radio" name="rt5" data-correct="true"> doze off</label>
+          <label><input type="radio" name="rt5"> check out</label>
+        </div>
+      </div>
+
+      <button class="submit-btn" onclick="grade('quiz-real','result-real')">تحقق من الإجابات</button>
+      <div class="result" id="result-real"></div>
+    </div>`;
+  }
+
+  if(type === 'words'){
+    html = `
+    <div class="section" id="quiz-words">
+      <h2>🧠 All Words Test</h2>
+
+      <div class="question">
+        <p>1️⃣ "hoopla" means:
+          <button class="hint-btn" onclick="toggleHint('aw-h1')">?</button>
+        </p>
+        <div class="hint" id="aw-h1">
+          <div class="en">Hint: Extra noise and attention.</div>
+          <hr><div class="ar">تلميح: ضجة واهتمام زائد حول شيء.</div>
+        </div>
+        <div class="options">
+          <label><input type="radio" name="aw1" data-correct="true"> excitement / publicity</label>
+          <label><input type="radio" name="aw1"> deep sadness</label>
+          <label><input type="radio" name="aw1"> heavy sleep</label>
+        </div>
+      </div>
+
+      <div class="question">
+        <p>2️⃣ "delusions" are:
+          <button class="hint-btn" onclick="toggleHint('aw-h2')">?</button>
+        </p>
+        <div class="hint" id="aw-h2">
+          <div class="en">Hint: Strong false beliefs.</div>
+          <hr><div class="ar">تلميح: أوهام يظن صاحبها أنها حقيقية.</div>
+        </div>
+        <div class="options">
+          <label><input type="radio" name="aw2" data-correct="true"> false beliefs</label>
+          <label><input type="radio" name="aw2"> electric parts</label>
+          <label><input type="radio" name="aw2"> short messages</label>
+        </div>
+      </div>
+
+      <div class="question">
+        <p>3️⃣ "span" means:
+          <button class="hint-btn" onclick="toggleHint('aw-h3')">?</button>
+        </p>
+        <div class="hint" id="aw-h3">
+          <div class="en">Hint: To cover distance or time.</div>
+          <hr><div class="ar">تلميح: يمتد عبر مسافة أو زمن.</div>
+        </div>
+        <div class="options">
+          <label><input type="radio" name="aw3" data-correct="true"> to extend across</label>
+          <label><input type="radio" name="aw3"> to shout loudly</label>
+          <label><input type="radio" name="aw3"> to fall asleep</label>
+        </div>
+      </div>
+
+      <div class="question">
+        <p>4️⃣ "prominent" means:
+          <button class="hint-btn" onclick="toggleHint('aw-h4')">?</button>
+        </p>
+        <div class="hint" id="aw-h4">
+          <div class="en">Hint: Important or well-known.</div>
+          <hr><div class="ar">تلميح: شخصية أو شيء مشهور/بارز.</div>
+        </div>
+        <div class="options">
+          <label><input type="radio" name="aw4" data-correct="true"> important / famous</label>
+          <label><input type="radio" name="aw4"> very common</label>
+          <label><input type="radio" name="aw4"> not real</label>
+        </div>
+      </div>
+
+      <div class="question">
+        <p>5️⃣ "rank" is:
+          <button class="hint-btn" onclick="toggleHint('aw-h5')">?</button>
+        </p>
+        <div class="hint" id="aw-h5">
+          <div class="en">Hint: Your level in a group.</div>
+          <hr><div class="ar">تلميح: ترتيبك أو درجتك بين الآخرين.</div>
+        </div>
+        <div class="options">
+          <label><input type="radio" name="aw5" data-correct="true"> position in an ordered group</label>
+          <label><input type="radio" name="aw5"> a sudden change</label>
+          <label><input type="radio" name="aw5"> a long speech</label>
+        </div>
+      </div>
+
+      <button class="submit-btn" onclick="grade('quiz-words','result-words')">تحقق من الإجابات</button>
+      <div class="result" id="result-words"></div>
+    </div>`;
+  }
+
+  if(type === 'grammar'){
+    html = `
+    <div class="section" id="quiz-grammar">
+      <h2>📚 Grammar & F.M.F Test</h2>
+
+      <div class="question">
+        <p>1️⃣ Future Perfect Progressive:
+          <button class="hint-btn" onclick="toggleHint('gr-h1')">?</button></p>
+        <div class="hint" id="gr-h1">
+          <div class="en">Hint: will have been + V-ing.</div>
+          <hr><div class="ar">تلميح: زمن يُستخدم للمدة قبل نقطة في المستقبل.</div>
+        </div>
+        <div class="options">
+          <label><input type="radio" name="gr1"> By 2025, I will study English.</label>
+          <label><input type="radio" name="gr1" data-correct="true"> By 2025, I will have been studying English for 5 years.</label>
+          <label><input type="radio" name="gr1"> By 2025, I studied English.</label>
+        </div>
+      </div>
+
+      <div class="question">
+        <p>2️⃣ Time clause rule:
+          <button class="hint-btn" onclick="toggleHint('gr-h2')">?</button></p>
+        <div class="hint" id="gr-h2">
+          <div class="en">Hint: No "will" after time words.</div>
+          <hr><div class="ar">تلميح: بعد when, before, after نستخدم مضارع بسيط.</div>
+        </div>
+        <div class="options">
+          <label><input type="radio" name="gr2"> When he will finish, he rests.</label>
+          <label><input type="radio" name="gr2" data-correct="true"> When he finishes, he will rest.</label>
+          <label><input type="radio" name="gr2"> When he finished, he will rest.</label>
+        </div>
+      </div>
+
+      <div class="question">
+        <p>3️⃣ Paired conjunction:</p>
+        <div class="options">
+          <label><input type="radio" name="gr3" data-correct="true"> He is not only polite but also helpful.</label>
+          <label><input type="radio" name="gr3"> He is not only polite and also helpful.</label>
+          <label><input type="radio" name="gr3"> He is either polite nor helpful.</label>
+        </div>
+      </div>
+
+      <div class="question">
+        <p>4️⃣ Comparative (good):</p>
+        <div class="options">
+          <label><input type="radio" name="gr4" data-correct="true"> better</label>
+          <label><input type="radio" name="gr4"> more good</label>
+          <label><input type="radio" name="gr4"> the most good</label>
+        </div>
+      </div>
+
+      <div class="question">
+        <p>5️⃣ The more…, the more…:
+          <button class="hint-btn" onclick="toggleHint('gr-h5')">?</button></p>
+        <div class="hint" id="gr-h5">
+          <div class="en">Hint: both parts start with "the".</div>
+          <hr><div class="ar">تلميح: the more في الجملة الأولى، the + صفة في الثانية.</div>
+        </div>
+        <div class="options">
+          <label><input type="radio" name="gr5" data-correct="true">
+            The more he practices, the better he becomes.</label>
+          <label><input type="radio" name="gr5">
+            The more he practices, better he becomes.</label>
+          <label><input type="radio" name="gr5">
+            The more he practices, he becomes the better.</label>
+        </div>
+      </div>
+
+      <button class="submit-btn" onclick="grade('quiz-grammar','result-grammar')">تحقق من الإجابات</button>
+      <div class="result" id="result-grammar"></div>
+    </div>`;
+  }
+
+  q.innerHTML = html;
+  q.scrollIntoView({behavior:'smooth'});
+}
+
+function grade(containerId, resultId){
+  const box = document.getElementById(containerId);
+  if(!box) return;
+  const qs = box.querySelectorAll('.question');
+  let score = 0;
+  qs.forEach(q=>{
+    const c = q.querySelector('input[data-correct="true"]');
+    if(c && c.checked) score++;
+  });
+  const r = document.getElementById(resultId);
+  if(r) r.innerText = `✅ You got ${score} / ${qs.length} in this test.`;
+}
+</script>
+
+</body>
+</html>
+
